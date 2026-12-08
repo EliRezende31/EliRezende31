@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="377" viewBox="0 0 1440 377" font-family="DejaVu Sans,sans-serif">
+<defs>
+<linearGradient id="bg"><stop stop-color="#122F3C"/><stop offset="1" stop-color="#194352"/></linearGradient>
+<linearGradient id="shape" x2="0" y2="1"><stop stop-color="#00AEA9" stop-opacity=".35"/><stop offset="1" stop-color="#00AEA9" stop-opacity=".03"/></linearGradient>
+</defs>
+<rect width="1440" height="377" rx="24" fill="url(#bg)"/>
+<path d="M 0 23 Q 0 0 23 0 H 1417 Q 1440 0 1440 8 H 0 Z" fill="#00AEA9"/>
+<g stroke="#85B7BD" opacity=".23">
+<path d="M1031 86H1342 M1031 131H1342 M1031 176H1342 M1031 221H1342 M1031 266H1342 M1031 311H1342"/>
+<path d="M1031 86V311 M1083 86V311 M1135 86V311 M1187 86V311 M1239 86V311 M1291 86V311 M1342 86V311"/>
+</g>
+<path d="M1031 259 L1083 248 L1135 213 L1187 231 L1239 169 L1291 184 L1342 113 L1342 311 L1031 311Z" fill="url(#shape)"/>
+<path d="M1031 259 L1083 248 L1135 213 L1187 231 L1239 169 L1291 184 L1342 113" stroke="#60E4DB" stroke-width="4" stroke-linejoin="round" fill="none"/>
+<g fill="#194352" stroke="#60E4DB" stroke-width="3">
+<circle cx="1031" cy="259" r="5"/><circle cx="1135" cy="213" r="5"/><circle cx="1239" cy="169" r="5"/><circle cx="1342" cy="113" r="6"/>
+</g>
+<rect x="71" y="68" width="419" height="36" rx="18" fill="#225263"/>
+<text x="88" y="92" fill="#9FEAE5" font-size="14" font-weight="700" letter-spacing="2.5">ANÁLISE · AUTOMAÇÃO · SISTEMAS</text>
+<text x="67" y="203" fill="#F2F5F5" font-size="86" font-weight="700" letter-spacing="-2">Eli Rezende</text>
+<text x="74" y="253" fill="#C6DDDF" font-size="27">Dados, automação e sistemas para resolver problemas de negócio</text>
+<path d="M75 284H644" stroke="#86B6BD" opacity=".38"/>
+<text x="75" y="322" fill="#9FEAE5" font-size="21" font-weight="600">Power BI  ·  SQL  ·  Python  ·  PostgreSQL</text>
+</svg>
