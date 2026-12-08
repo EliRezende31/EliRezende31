@@ -8,11 +8,16 @@ Gosto de pegar uma rotina que depende de várias planilhas ou conferências manu
 
 ## O que eu construo
 
-- **Sistemas para a operação:** ferramentas de acompanhamento de produção e registro de eventos por turno.
+- **Sistemas para a operação:** ferramentas para acompanhar processos, registrar ocorrências e organizar informações da operação.
 - **Automações de rotina:** consolidação de informações e validações para reduzir trabalho manual.
 - **Análises e painéis:** indicadores de produção, estoque, vendas e logística para orientar decisões.
 
 Uso **Power BI, Power Query e Excel** para organizar e apresentar indicadores, **SQL** para consultar e conferir as bases e **Python** para validações e automações. No estudo de frete, usei **PostgreSQL** para preparar e conferir a base.
+
+## Formação
+
+- Graduação em **Análise e Desenvolvimento de Sistemas**.
+- Pós-graduações em **Análise de Dados** e **Segurança Cibernética**.
 
 ## Estudo de caso: frete em vendas industriais
 
