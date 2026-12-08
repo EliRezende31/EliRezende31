@@ -1,8 +1,8 @@
-![Eli Rezende | Planejamento e controle de produção, automação e dados](capa-perfil.png)
+![Eli Rezende | Dados, automação e sistemas](capa-profissional.svg)
 
 ## Sobre mim
 
-Sou **analista de PCP pleno**. Trabalho com planejamento e controle de produção em mineração e desenvolvo soluções para quem precisa acompanhar a operação, fechar um turno ou investigar um desvio.
+Sou **analista de PCP pleno** e desenvolvo soluções de dados e automação para problemas de negócio. Minha experiência em planejamento e produção na mineração me ensinou a entender o processo antes de escolher quais dados analisar ou quais etapas automatizar.
 
 Gosto de pegar uma rotina que depende de várias planilhas ou conferências manuais e deixá-la mais fácil de executar e revisar.
 
@@ -12,7 +12,7 @@ Gosto de pegar uma rotina que depende de várias planilhas ou conferências manu
 - **Automações de rotina:** consolidação de informações e validações para reduzir trabalho manual.
 - **Análises e painéis:** indicadores de produção, estoque, vendas e logística para orientar decisões.
 
-Uso **Power BI, Power Query e Excel** para organizar e apresentar indicadores, **SQL** para consultar e conferir as bases e **Python** para validações e automações. Também já trabalhei com **SQLite** em soluções locais.
+Uso **Power BI, Power Query e Excel** para organizar e apresentar indicadores, **SQL** para consultar e conferir as bases e **Python** para validações e automações. No estudo de frete, usei **PostgreSQL** para preparar e conferir a base.
 
 ## Estudo de caso: frete em vendas industriais
 
